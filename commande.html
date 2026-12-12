@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commander | Youssef Store</title>
+  <meta name="description" content="Formulaire de commande fictive avec paiement à la livraison.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&amp;family=Nunito:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/main.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      const theme = localStorage.getItem("theme");
+      if (theme) document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Youssef Store.com</a>
+      <button class="header__button" type="button" data-theme-button aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 14.5A9 9 0 0 1 9.500 3 9 9 0 1 0 21 14.500Z"/></svg>
+        <span>Mode sombre</span>
+      </button>
+      <button class="header__button header__menu" type="button" data-menu-button aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Accueil</a></li>
+          <li><a class="nav__link" href="boutique.html">Boutique</a></li>
+          <li><a class="nav__link" href="commande.html" aria-current="page">Commander</a></li>
+          <li><a class="nav__link" href="a-propos.html">À propos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu" tabindex="-1">
+    <section class="section">
+      <div class="container">
+        <h1>Commander</h1>
+        <p>Tous les champs sont obligatoires, sauf la couleur. Démonstration : n'entrez pas de données réelles.</p>
+        <div class="alert" data-status role="status" tabindex="-1" hidden></div>
+        <form class="form" action="confirmation.html" method="get" data-order-form>
+          <div class="field">
+  <label for="nom">Nom et prénom</label>
+  <input class="field__input" id="nom" name="nom" type="text" autocomplete="name" minlength="3" required aria-describedby="nom-erreur">
+  
+  <span class="field__error" id="nom-erreur"></span>
+</div><div class="field">
+  <label for="telephone">Téléphone</label>
+  <input class="field__input" id="telephone" name="telephone" type="tel" autocomplete="tel" pattern="(\+216)?[ ]?[0-9]{2}[ ]?[0-9]{3}[ ]?[0-9]{3}" required aria-describedby="telephone-aide telephone-erreur">
+  <span class="field__help" id="telephone-aide">Exemple : 20 123 456</span>
+  <span class="field__error" id="telephone-erreur"></span>
+</div><div class="field">
+  <label for="adresse">Adresse de livraison</label>
+  <input class="field__input" id="adresse" name="adresse" type="text" autocomplete="address-line1" minlength="8" required aria-describedby="adresse-erreur">
+  
+  <span class="field__error" id="adresse-erreur"></span>
+</div><div class="field">
+  <label for="modele">Modèle</label>
+  <select class="field__input" id="modele" name="modele" required aria-describedby="modele-erreur"><option value="">Choisir…</option><option value="air-force">Air Force — 249 DT</option><option value="air-jordan">Air Jordan — 179 DT</option><option value="blazer">Blazer — 189 DT</option><option value="crater">Crater — 149 DT</option><option value="hippie">Hippie — 159 DT</option><option value="air-jordan-vert">Air Jordan Green — 179 DT</option></select>
+  
+  <span class="field__error" id="modele-erreur"></span>
+</div><div class="field">
+  <label for="pointure">Pointure</label>
+  <select class="field__input" id="pointure" name="pointure" required aria-describedby="pointure-erreur"><option value="">Choisir…</option><option>42</option><option>43</option><option>44</option></select>
+  
+  <span class="field__error" id="pointure-erreur"></span>
+</div><div class="field"><label for="couleur">Couleur (facultatif)</label><select class="field__input" id="couleur" name="couleur" aria-describedby="couleur-erreur"><option value="">Couleur par défaut</option><option>Blanc</option><option>Bleu</option><option>Gris clair</option><option>Vert</option><option>Noir</option><option>Gris</option><option>Gris foncé</option></select><span class="field__error" id="couleur-erreur"></span></div>
+          <button class="button" type="submit">Valider la commande</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <ul class="cluster" aria-label="Nos réseaux"><li><img class="footer__icon" src="./img/facebook.png" alt="Facebook" width="24" height="24" loading="lazy"></li><li><img class="footer__icon" src="./img/instagram.png" alt="Instagram" width="24" height="24" loading="lazy"></li><li><img class="footer__icon" src="./img/whatsapp.png" alt="Whatsapp" width="24" height="24" loading="lazy"></li></ul>
+      <p>@Mohamed Elabidi. All rights reserved. 2023.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boutique | Youssef Store</title>
+  <meta name="description" content="Les modèles de chaussures Youssef Store.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&amp;family=Nunito:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/main.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      const theme = localStorage.getItem("theme");
+      if (theme) document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Youssef Store.com</a>
+      <button class="header__button" type="button" data-theme-button aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 14.5A9 9 0 0 1 9.500 3 9 9 0 1 0 21 14.500Z"/></svg>
+        <span>Mode sombre</span>
+      </button>
+      <button class="header__button header__menu" type="button" data-menu-button aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Accueil</a></li>
+          <li><a class="nav__link" href="boutique.html" aria-current="page">Boutique</a></li>
+          <li><a class="nav__link" href="commande.html">Commander</a></li>
+          <li><a class="nav__link" href="a-propos.html">À propos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu" tabindex="-1">
+    <section class="section">
+      <div class="container stack">
+        <h1>Boutique</h1>
+        <div class="cluster" role="group" aria-label="Filtrer par catégorie" data-filters hidden><button class="button button--outline" type="button" value="tous" aria-pressed="true">Tous</button><button class="button button--outline" type="button" value="ville" aria-pressed="false">Ville</button><button class="button button--outline" type="button" value="sport" aria-pressed="false">Sport</button></div>
+        <p aria-live="polite" data-result>6 modèle(s) affiché(s)</p>
+      </div>
+      <div class="container">
+        <h2 class="visually-hidden">Liste des modèles</h2>
+        <ul class="grid"><li class="card-slot" data-category="ville">
+  <article class="card">
+    <div class="card__media"><picture>
+  <source type="image/webp" srcset="img/air-400.webp 400w, img/air-612.webp 612w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img src="./img/air.png" alt="Chaussure Air Force, blanc" width="612" height="408" loading="lazy" decoding="async">
+</picture></div>
+    <div class="card__body">
+      <span class="badge">Ville</span>
+      <h3 class="card__title"><a class="card__link" href="produit-air-force.html">Air Force</a></h3>
+      <p class="price">249 DT</p>
+    </div>
+  </article>
+</li><li class="card-slot" data-category="sport">
+  <article class="card">
+    <div class="card__media"><picture>
+  <source type="image/webp" srcset="img/jordan-400.webp 400w, img/jordan-574.webp 574w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img src="./img/jordan.png" alt="Chaussure Air Jordan, gris clair" width="574" height="435" loading="lazy" decoding="async">
+</picture></div>
+    <div class="card__body">
+      <span class="badge">Sport</span>
+      <h3 class="card__title"><a class="card__link" href="produit-air-jordan.html">Air Jordan</a></h3>
+      <p class="price">179 DT</p>
+    </div>
+  </article>
+</li><li class="card-slot" data-category="ville">
+  <article class="card">
+    <div class="card__media"><picture>
+  <source type="image/webp" srcset="img/blazer-348.webp 348w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img src="./img/blazer.png" alt="Chaussure Blazer, blanc" width="348" height="348" loading="lazy" decoding="async">
+</picture></div>
+    <div class="card__body">
+      <span class="badge">Ville</span>
+      <h3 class="card__title"><a class="card__link" href="produit-blazer.html">Blazer</a></h3>
+      <p class="price">189 DT</p>
+    </div>
+  </article>
+</li><li class="card-slot" data-category="sport">
+  <article class="card">
+    <div class="card__media"><picture>
+  <source type="image/webp" srcset="img/crater-400.webp 400w, img/crater-579.webp 579w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img src="./img/crater.png" alt="Chaussure Crater, noir" width="579" height="431" loading="lazy" decoding="async">
+</picture></div>
+    <div class="card__body">
+      <span class="badge">Sport</span>
+      <h3 class="card__title"><a class="card__link" href="produit-crater.html">Crater</a></h3>
+      <p class="price">149 DT</p>
+    </div>
+  </article>
+</li><li class="card-slot" data-category="ville">
+  <article class="card">
+    <div class="card__media"><picture>
+  <source type="image/webp" srcset="img/hippie-400.webp 400w, img/hippie-746.webp 746w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img src="./img/hippie.png" alt="Chaussure Hippie, gris" width="746" height="782" loading="lazy" decoding="async">
+</picture></div>
+    <div class="card__body">
+      <span class="badge">Ville</span>
+      <h3 class="card__title"><a class="card__link" href="produit-hippie.html">Hippie</a></h3>
+      <p class="price">159 DT</p>
+    </div>
+  </article>
+</li><li class="card-slot" data-category="sport">
+  <article class="card">
+    <div class="card__media"><picture>
+  <source type="image/webp" srcset="img/jordan2-400.webp 400w, img/jordan2-722.webp 722w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img src="./img/jordan2.png" alt="Chaussure Air Jordan Green, vert" width="722" height="700" loading="lazy" decoding="async">
+</picture></div>
+    <div class="card__body">
+      <span class="badge">Sport</span>
+      <h3 class="card__title"><a class="card__link" href="produit-air-jordan-vert.html">Air Jordan Green</a></h3>
+      <p class="price">179 DT</p>
+    </div>
+  </article>
+</li></ul>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <ul class="cluster" aria-label="Nos réseaux"><li><img class="footer__icon" src="./img/facebook.png" alt="Facebook" width="24" height="24" loading="lazy"></li><li><img class="footer__icon" src="./img/instagram.png" alt="Instagram" width="24" height="24" loading="lazy"></li><li><img class="footer__icon" src="./img/whatsapp.png" alt="Whatsapp" width="24" height="24" loading="lazy"></li></ul>
+      <p>@Mohamed Elabidi. All rights reserved. 2023.</p>
+    </div>
+  </footer>
+</body>
+</html>

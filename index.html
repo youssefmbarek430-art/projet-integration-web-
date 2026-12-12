@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil | Youssef Store</title>
+  <meta name="description" content="Youssef Store, boutique de chaussures en Tunisie.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&amp;family=Nunito:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/main.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      const theme = localStorage.getItem("theme");
+      if (theme) document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Youssef Store.com</a>
+      <button class="header__button" type="button" data-theme-button aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 14.5A9 9 0 0 1 9.500 3 9 9 0 1 0 21 14.500Z"/></svg>
+        <span>Mode sombre</span>
+      </button>
+      <button class="header__button header__menu" type="button" data-menu-button aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" aria-current="page">Accueil</a></li>
+          <li><a class="nav__link" href="boutique.html">Boutique</a></li>
+          <li><a class="nav__link" href="commande.html">Commander</a></li>
+          <li><a class="nav__link" href="a-propos.html">À propos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu" tabindex="-1">
+    <h1 class="visually-hidden">Youssef Store : boutique de chaussures</h1>
+    <nav class="section container" aria-label="Modèles en vitrine"><ul class="cluster"><li><a class="button button--outline" href="#slide-air-force">Air Force</a></li><li><a class="button button--outline" href="#slide-air-jordan">Air Jordan</a></li><li><a class="button button--outline" href="#slide-blazer">Blazer</a></li><li><a class="button button--outline" href="#slide-crater">Crater</a></li><li><a class="button button--outline" href="#slide-hippie">Hippie</a></li></ul></nav>
+    <ul class="slider" tabindex="0" aria-label="Vitrine, défilement horizontal"><li class="slide" id="slide-air-force">
+  <div class="slide__visual"><picture>
+  <source type="image/webp" srcset="img/air-400.webp 400w, img/air-612.webp 612w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img class="slide__image" src="./img/air.png" alt="Chaussure Air Force" width="612" height="408" fetchpriority="high" decoding="async">
+</picture></div>
+  <div class="slide__info"><h2 class="slide__title">Air Force</h2><p class="price">249 DT</p><a class="button" href="produit-air-force.html">Acheter<span class="visually-hidden"> Air Force</span></a></div>
+</li><li class="slide" id="slide-air-jordan">
+  <div class="slide__visual"><picture>
+  <source type="image/webp" srcset="img/jordan-400.webp 400w, img/jordan-574.webp 574w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img class="slide__image" src="./img/jordan.png" alt="Chaussure Air Jordan" width="574" height="435" loading="lazy" decoding="async">
+</picture></div>
+  <div class="slide__info"><h2 class="slide__title">Air Jordan</h2><p class="price">179 DT</p><a class="button" href="produit-air-jordan.html">Acheter<span class="visually-hidden"> Air Jordan</span></a></div>
+</li><li class="slide" id="slide-blazer">
+  <div class="slide__visual"><picture>
+  <source type="image/webp" srcset="img/blazer-348.webp 348w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img class="slide__image" src="./img/blazer.png" alt="Chaussure Blazer" width="348" height="348" loading="lazy" decoding="async">
+</picture></div>
+  <div class="slide__info"><h2 class="slide__title">Blazer</h2><p class="price">189 DT</p><a class="button" href="produit-blazer.html">Acheter<span class="visually-hidden"> Blazer</span></a></div>
+</li><li class="slide" id="slide-crater">
+  <div class="slide__visual"><picture>
+  <source type="image/webp" srcset="img/crater-400.webp 400w, img/crater-579.webp 579w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img class="slide__image" src="./img/crater.png" alt="Chaussure Crater" width="579" height="431" loading="lazy" decoding="async">
+</picture></div>
+  <div class="slide__info"><h2 class="slide__title">Crater</h2><p class="price">149 DT</p><a class="button" href="produit-crater.html">Acheter<span class="visually-hidden"> Crater</span></a></div>
+</li><li class="slide" id="slide-hippie">
+  <div class="slide__visual"><picture>
+  <source type="image/webp" srcset="img/hippie-400.webp 400w, img/hippie-746.webp 746w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img class="slide__image" src="./img/hippie.png" alt="Chaussure Hippie" width="746" height="782" loading="lazy" decoding="async">
+</picture></div>
+  <div class="slide__info"><h2 class="slide__title">Hippie</h2><p class="price">159 DT</p><a class="button" href="produit-hippie.html">Acheter<span class="visually-hidden"> Hippie</span></a></div>
+</li></ul>
+    <section class="section" aria-labelledby="t-avantages">
+      <div class="container"><h2 id="t-avantages">Nos avantages</h2><ul class="grid"><li class="feature">
+  <svg class="feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6h12v11H2zM14 10h4l4 4v3h-8M6 20a2 2 0 1 0 .1 0M18 20a2 2 0 1 0 .1 0"/></svg>
+  <div><h3 class="feature__title">Livraison gratuite</h3><p>Partout en Tunisie.</p></div>
+</li><li class="feature">
+  <svg class="feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9h11a5 5 0 0 1 0 10H8M8 5 4 9l4 4"/></svg>
+  <div><h3 class="feature__title">Retour 30 jours</h3><p>Échange ou remboursement.</p></div>
+</li><li class="feature">
+  <img class="feature__icon" src="./img/gift.png" alt="" width="40" height="40" loading="lazy">
+  <div><h3 class="feature__title">Cartes cadeaux</h3><p>À offrir à vos proches.</p></div>
+</li><li class="feature">
+  <img class="feature__icon" src="./img/contact.png" alt="" width="40" height="40" loading="lazy">
+  <div><h3 class="feature__title">Contactez-nous</h3><p>Nous répondons à vos questions.</p></div>
+</li></ul></div>
+    </section>
+    <section class="section" aria-labelledby="t-selection">
+      <div class="container"><h2 id="t-selection">Notre sélection</h2><ul class="grid"><li class="card-slot" data-category="ville">
+  <article class="card">
+    <div class="card__media"><picture>
+  <source type="image/webp" srcset="img/air-400.webp 400w, img/air-612.webp 612w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img src="./img/air.png" alt="Chaussure Air Force, blanc" width="612" height="408" loading="lazy" decoding="async">
+</picture></div>
+    <div class="card__body">
+      <span class="badge">Ville</span>
+      <h3 class="card__title"><a class="card__link" href="produit-air-force.html">Air Force</a></h3>
+      <p class="price">249 DT</p>
+    </div>
+  </article>
+</li><li class="card-slot" data-category="sport">
+  <article class="card">
+    <div class="card__media"><picture>
+  <source type="image/webp" srcset="img/jordan-400.webp 400w, img/jordan-574.webp 574w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img src="./img/jordan.png" alt="Chaussure Air Jordan, gris clair" width="574" height="435" loading="lazy" decoding="async">
+</picture></div>
+    <div class="card__body">
+      <span class="badge">Sport</span>
+      <h3 class="card__title"><a class="card__link" href="produit-air-jordan.html">Air Jordan</a></h3>
+      <p class="price">179 DT</p>
+    </div>
+  </article>
+</li><li class="card-slot" data-category="ville">
+  <article class="card">
+    <div class="card__media"><picture>
+  <source type="image/webp" srcset="img/blazer-348.webp 348w" sizes="(min-width: 64rem) 33vw, 100vw">
+  <img src="./img/blazer.png" alt="Chaussure Blazer, blanc" width="348" height="348" loading="lazy" decoding="async">
+</picture></div>
+    <div class="card__body">
+      <span class="badge">Ville</span>
+      <h3 class="card__title"><a class="card__link" href="produit-blazer.html">Blazer</a></h3>
+      <p class="price">189 DT</p>
+    </div>
+  </article>
+</li></ul></div>
+    </section>
+    <section class="section" aria-labelledby="t-galerie">
+      <div class="container"><h2 id="t-galerie">Inspiration</h2><ul class="grid"><li class="gallery__item"><h3 lang="en">Be Yourself!</h3><img class="gallery__image" src="https://images.pexels.com/photos/13159244/pexels-photo-13159244.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" srcset="https://images.pexels.com/photos/13159244/pexels-photo-13159244.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=400 400w, https://images.pexels.com/photos/13159244/pexels-photo-13159244.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/13159244/pexels-photo-13159244.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260 1260w" sizes="(min-width: 40rem) 33vw, 100vw" alt="" loading="lazy"></li><li class="gallery__item"><h3 lang="en">This is the First Day of Your New Life</h3><img class="gallery__image" src="https://images.pexels.com/photos/2982100/pexels-photo-2982100.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" srcset="https://images.pexels.com/photos/2982100/pexels-photo-2982100.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=400 400w, https://images.pexels.com/photos/2982100/pexels-photo-2982100.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/2982100/pexels-photo-2982100.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260 1260w" sizes="(min-width: 40rem) 33vw, 100vw" alt="" loading="lazy"></li><li class="gallery__item"><h3 lang="en">Just Do it!</h3><img class="gallery__image" src="https://images.pexels.com/photos/1018911/pexels-photo-1018911.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" srcset="https://images.pexels.com/photos/1018911/pexels-photo-1018911.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=400 400w, https://images.pexels.com/photos/1018911/pexels-photo-1018911.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/1018911/pexels-photo-1018911.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260 1260w" sizes="(min-width: 40rem) 33vw, 100vw" alt="" loading="lazy"></li></ul></div>
+    </section>
+    <section class="season" aria-labelledby="t-saison">
+      <img class="season__image" src="https://images.pexels.com/photos/34514/spot-runs-start-la.jpg?auto=compress&amp;cs=tinysrgb&amp;w=800" srcset="https://images.pexels.com/photos/34514/spot-runs-start-la.jpg?auto=compress&amp;cs=tinysrgb&amp;w=400 400w, https://images.pexels.com/photos/34514/spot-runs-start-la.jpg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/34514/spot-runs-start-la.jpg?auto=compress&amp;cs=tinysrgb&amp;w=1260 1260w" sizes="(min-width: 64rem) 33vw, 100vw" alt="" loading="lazy">
+      <div class="season__content"><h2 id="t-saison" lang="en">New Collection</h2><a class="button" href="boutique.html">Choisissez votre style</a></div>
+      <picture>
+        <source media="(min-width: 64rem)" srcset="https://images.pexels.com/photos/7856965/pexels-photo-7856965.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800">
+        <img class="season__image" src="https://images.pexels.com/photos/7856965/pexels-photo-7856965.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;w=500" alt="" loading="lazy">
+      </picture>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <ul class="cluster" aria-label="Nos réseaux"><li><img class="footer__icon" src="./img/facebook.png" alt="Facebook" width="24" height="24" loading="lazy"></li><li><img class="footer__icon" src="./img/instagram.png" alt="Instagram" width="24" height="24" loading="lazy"></li><li><img class="footer__icon" src="./img/whatsapp.png" alt="Whatsapp" width="24" height="24" loading="lazy"></li></ul>
+      <p>@youssefmbarek. All rights reserved. 2023.</p>
+    </div>
+  </footer>
+</body>
+</html>

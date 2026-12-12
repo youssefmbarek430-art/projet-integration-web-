@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confirmation | Youssef Store</title>
+  <meta name="description" content="Confirmation de la commande fictive.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&amp;family=Nunito:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/main.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      const theme = localStorage.getItem("theme");
+      if (theme) document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Youssef Store.com</a>
+      <button class="header__button" type="button" data-theme-button aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 14.5A9 9 0 0 1 9.500 3 9 9 0 1 0 21 14.500Z"/></svg>
+        <span>Mode sombre</span>
+      </button>
+      <button class="header__button header__menu" type="button" data-menu-button aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Accueil</a></li>
+          <li><a class="nav__link" href="boutique.html">Boutique</a></li>
+          <li><a class="nav__link" href="commande.html" aria-current="page">Commander</a></li>
+          <li><a class="nav__link" href="a-propos.html">À propos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu" tabindex="-1">
+    <section class="section">
+      <div class="container stack">
+        <h1>Merci !</h1>
+        <p>Votre commande fictive est enregistrée. Aucun paiement n'est demandé.</p>
+        <a class="button" href="boutique.html">Retour à la boutique</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <ul class="cluster" aria-label="Nos réseaux"><li><img class="footer__icon" src="./img/facebook.png" alt="Facebook" width="24" height="24" loading="lazy"></li><li><img class="footer__icon" src="./img/instagram.png" alt="Instagram" width="24" height="24" loading="lazy"></li><li><img class="footer__icon" src="./img/whatsapp.png" alt="Whatsapp" width="24" height="24" loading="lazy"></li></ul>
+      <p>@Mohamed Elabidi. All rights reserved. 2023.</p>
+    </div>
+  </footer>
+</body>
+</html>
